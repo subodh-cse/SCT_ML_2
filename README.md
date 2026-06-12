@@ -1,17 +1,17 @@
 # SCT_ML_2 - Customer Segmentation Using K-Means Clustering
 
-## Project Overview
+#Project Overview
 
 This project implements the K-Means Clustering algorithm to group customers of a retail store based on their purchase behavior. The model uses customer annual income and spending score to identify different customer segments.
 
-## Technologies Used
+# Technologies Used
 
 * Python
 * Pandas
 * Scikit-learn
 * Matplotlib
 
-## Features
+# Features
 
 * Data Loading and Preprocessing
 * Customer Segmentation using K-Means Clustering
@@ -19,7 +19,7 @@ This project implements the K-Means Clustering algorithm to group customers of a
 * Cluster Visualization
 * Customer Behavior Analysis
 
-## Dataset
+# Dataset
 
 The project uses the Mall Customer Dataset containing:
 
@@ -29,13 +29,13 @@ The project uses the Mall Customer Dataset containing:
 * Annual Income (k$)
 * Spending Score (1-100)
 
-## Machine Learning Algorithm
+# Machine Learning Algorithm
 
-### K-Means Clustering
+# K-Means Clustering
 
 K-Means is an unsupervised machine learning algorithm that groups similar data points into clusters based on their characteristics.
 
-## Data Visualization
+# Data Visualization
 
 The project includes:
 
@@ -43,7 +43,7 @@ The project includes:
 2. Customer Segmentation Scatter Plot
 3. Cluster Centers Visualization
 
-## Project Structure
+# Project Structure
 
 ```text
 SCT_ML_2/
@@ -54,7 +54,7 @@ SCT_ML_2/
 └── README.md
 ```
 
-## Installation
+# Installation
 
 Clone the repository:
 
@@ -74,7 +74,7 @@ Install required libraries:
 pip install -r requirements.txt
 ```
 
-## Run the Project
+# Run the Project
 
 ```bash
 python customer_segmentation.py
@@ -82,13 +82,13 @@ python customer_segmentation.py
 
 ## Output Screenshots
 
-### Elbow Method
+#Elbow Method
 
-![Elbow Method](elbow_method.png)
+![Elbow Method](Elbow%20Method.png)
 
-### Customer Segmentation
+# Customer Segmentation
 
-![Customer Segmentation](customer_clusters.png)
+![Customer Segmentation](Customer%20Segmentation%20using%20K-Means.png)
 
 ## Future Improvements
 
@@ -97,11 +97,11 @@ python customer_segmentation.py
 * Create an interactive dashboard
 * Deploy the project as a web application
 
-## Conclusion
+# Conclusion
 
 This project demonstrates how K-Means Clustering can be used to segment customers based on spending behavior and annual income. Customer segmentation helps businesses better understand customer groups and improve marketing strategies.
 
-## Author
+# Author
 
 Subodh
 
